@@ -1,0 +1,8 @@
+/target
+torbox_config.json
+torbox_last_session.json
+torbox_error_log.txt
+torbox_downloader.txt
+torbox_next_steps.txt
+*.part
+*.meta
