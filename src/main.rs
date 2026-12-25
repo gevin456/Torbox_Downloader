@@ -20,7 +20,7 @@ const BASE_URL: &str = "https://api.torbox.app/v1/api";
 const CONFIG_FILE: &str = "torbox_config.json";
 const SESSION_FILE: &str = "torbox_last_session.json";
 const ERROR_LOG_FILE: &str = "torbox_error_log.txt";
-const DEFAULT_API_KEY: &str = "51399525-f05b-44e8-b192-d5d463a20afc";
+const DEFAULT_API_KEY: &str = ";
 const MAX_CONCURRENT_FILES: usize = 8;
 
 #[derive(Serialize, Deserialize, Default, Clone)]
