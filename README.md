@@ -17,3 +17,18 @@ git clone [https://github.com/gevin456/Torbox_Downloader.git)
 cd torbox-downloader
 cargo build --release
 cargo install --path .
+```
+UsageBash
+```
+./target/release/torbox-downloader
+```
+On first run, you'll be prompted for your TorBox API key and download directory. They are saved locally to torbox_config.json (with 0600 permissions on Linux).
+
+Shortcuts While Downloading
+u / f — Upload .torrent file(s) or paste magnet link(s)
+
+b — Browse TorBox cloud account
+
+r — Retry/resume failed downloads
+
+q — Quit (saves session state)
