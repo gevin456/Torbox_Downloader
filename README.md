@@ -13,7 +13,7 @@ A cross-platform, resumable CLI downloader for [TorBox](https://torbox.app) writ
 
 ## Build & Install
 ```bash
-git clone [https://github.com/YOUR_USERNAME/torbox-downloader.git](https://github.com/YOUR_USERNAME/torbox-downloader.git)
+git clone [https://github.com/gevin456/Torbox_Downloader.git)
 cd torbox-downloader
 cargo build --release
 cargo install --path .
